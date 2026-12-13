@@ -14,3 +14,9 @@ Research questions:
 1. What features have the most influence on life expectancy?
 2. Are there any patterns between developing and developed nations?
 3. Which of the four models predicts life expectancy the most accurately and consistently, and does PCA help or hurt?
+
+## References
+Rajarshi, K. Life Expectancy (WHO). Kaggle. https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who
+World Health Organization, Global Health Observatory. https://www.who.int/data/gho
+Pedregosa et al. (2011). Scikit-learn: Machine Learning in Python. JMLR 12, 2825-2830.
+Chen, T., & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. KDD '16.
